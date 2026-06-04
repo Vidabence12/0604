@@ -1,0 +1,64 @@
+Sajttorta (málnás);torta;8100
+Citrom;torta;3510
+Citrom;torta;6660
+Legényfogó;torta;3870
+Legényfogó;torta;7380
+Három kívánság;torta;5130
+Három kívánság;torta;5130
+Dobos;torta;8100
+Dobos;torta;4230
+Csokoládémousse;torta;3510
+Csokoládémousse;torta;6660
+Oroszkrém;torta;7380
+Oroszkrém;torta;3870
+Trüffel;torta;4860
+Tejszínes gyümölcsös (meggy);torta;7380
+Tejszínes gyümölcsös (meggy);torta;3870
+Sós karamella;torta;4230
+Sós karamella;torta;8100
+Rigó Jancsi;torta;3510
+Rigó Jancsi;torta;6660
+Tejszínes gyümölcsös (erdei gyümölcs);torta;3870
+Tejszínes gyümölcsös (erdei gyümölcs);torta;7380
+Ez+Az (csokoládé és gesztenye);torta;8100
+Ez+Az (csokoládé és gesztenye);torta;4230
+Málnás mascarpone;torta;5130
+Ferrero;torta;5130
+Csokoládémousse fényes csokoládéval;torta;8280
+Csokoládémousse fényes csokoládéval;torta;4410
+Lúdláb;torta;8100
+Lúdláb;torta;4230
+Sacher;torta;7380
+Sacher;torta;3870
+Eszterházy;torta;7560
+Eszterházy;torta;4050
+Pisztáciás-málnás mascarpone;torta;5760
+Túrókrém gyümölccsel;torta;6660
+Túrókrém gyümölccsel;torta;3510
+Somlói;torta;4860
+Palermo;torta;6660
+Palermo;torta;3510
+Ünnepi diótorta grillázzsal;torta;5130
+Tejszínes gyümölcsös (málna);torta;7380
+Tejszínes gyümölcsös (málna);torta;3870
+Marcipános csokoládé;torta;5130
+Szedres csokoládé;torta;8100
+Szedres csokoládé;torta;4230
+Mézeskalács;torta;5130
+Tiramisu;torta;4860
+Zalavári gesztenye;torta;5130
+Danubius;torta;3870
+Danubius;torta;7380
+Alpesi karamell;torta;7560
+Alpesi karamell;torta;4050
+Puncs;torta;3510
+Puncs;torta;6660
+Oreo;torta;5130
+Vintage;torta;8910
+Feketeerdő;torta;8100
+Feketeerdő;torta;4230
+Rákóczi-túrós;torta;3510
+Rákóczi-túrós;torta;6660
+Dió;torta;4230
+Dió;torta;8100
+Mákos guba;torta;4230
